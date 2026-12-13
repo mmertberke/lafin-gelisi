@@ -1,0 +1,71 @@
+{
+  "model": "emreseyhan/es-Bilge-gemma3-27b-translate-GGUF",
+  "sha256": "037df9df1cdbd9f3fdd250e4da691a525b276e0e6f5b9181eaf476c8cd74ddf5",
+  "nicemleme": "Q4_K_M",
+  "llama_cpp": "b13171",
+  "sonuclar": [
+    {
+      "girdi": "Sağ ol ya.",
+      "beklenen_ton": null,
+      "ceviri": "Thanks.",
+      "bitis": "stop",
+      "sure_sn": 10.9
+    },
+    {
+      "girdi": "— Anahtarını otobüste unutmuşsun. Koşup aldım.\n— Sağ ol ya.",
+      "beklenen_ton": "İçten teşekkür",
+      "ceviri": "— You left your key on the bus. I ran and got it.\n— Thanks, man.",
+      "bitis": "stop",
+      "sure_sn": 39.74
+    },
+    {
+      "girdi": "— Sürpriz partiyi yanlışlıkla annene de söyledim.\n— Sağ ol ya.",
+      "beklenen_ton": "Sitem",
+      "ceviri": "— I accidentally told your mother about the surprise party.\n— Thanks a lot.",
+      "bitis": "stop",
+      "sure_sn": 33.73
+    },
+    {
+      "girdi": "Hadi canım!",
+      "beklenen_ton": null,
+      "ceviri": "Come on!",
+      "bitis": "stop",
+      "sure_sn": 14.97
+    },
+    {
+      "girdi": "— Biliyor musun, çekilişte ikimize de bilet çıkmış!\n— Hadi canım!",
+      "beklenen_ton": "Sevinçli şaşkınlık",
+      "ceviri": "— You know, we both won the lottery!\n— Come on!",
+      "bitis": "stop",
+      "sure_sn": 33.38
+    },
+    {
+      "girdi": "— Ben o dağı terlikle on dakikada çıktım.\n— Hadi canım!",
+      "beklenen_ton": "İnanmama",
+      "ceviri": "— I climbed that mountain in ten minutes, wearing slippers.\n— Come on!",
+      "bitis": "stop",
+      "sure_sn": 32.33
+    },
+    {
+      "girdi": "Kolay gelsin.",
+      "beklenen_ton": null,
+      "ceviri": "Good luck.",
+      "bitis": "stop",
+      "sure_sn": 15.25
+    },
+    {
+      "girdi": "— Usta, seni tutmayayım. Daha boyanacak iki oda varmış.\n— Kolay gelsin.",
+      "beklenen_ton": "Çalışana içten iyi dilek",
+      "ceviri": "— Master, I won't keep you. There are two more rooms to be painted.\n— Good luck.",
+      "bitis": "stop",
+      "sure_sn": 40.51
+    },
+    {
+      "girdi": "— Madem bir gecede üç tez yazabileceğini söylüyorsun, ben yatıyorum.\n— Kolay gelsin.",
+      "beklenen_ton": "Alaycı vedalaşma",
+      "ceviri": "— Since you say you can write three theses in one night, I'm going to bed.\n— Good luck.",
+      "bitis": "stop",
+      "sure_sn": 41.69
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+"""Yerel llama-server üzerinde üç ifade için dokuz bağımsız çeviri üret."""
+import json
+import time
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+ROOT = Path(__file__).resolve().parent
+API = "http://127.0.0.1:18089"
+PROMPT = "Translate the following segment into English, without additional explanation."
+
+
+def request(path, payload=None):
+    data = json.dumps(payload).encode() if payload is not None else None
+    req = Request(API + path, data=data, headers={"Content-Type": "application/json"})
+    with urlopen(req, timeout=600) as response:
+        return json.load(response)
+
+
+def run():
+    props = request("/props")
+    if Path(props["model_path"]).resolve() != ROOT / ".local-model/bilge-Q4_K_M.gguf":
+        raise RuntimeError("Beklenen model yüklenmedi.")
+    cases = json.loads((ROOT / "pilot.json").read_text())
+    inputs = {}
+    for case in cases:
+        phrase = case["ifade"]
+        inputs.setdefault(phrase, None)
+        inputs[f'— {case["baglam"]}\n— {phrase}'] = case["ton"]
+    results = []
+    for source, tone in inputs.items():
+        start = time.monotonic()
+        reply = request("/v1/chat/completions", {
+            "messages": [
+                {"role": "system", "content": "You are a helpful assistant."},
+                {"role": "user", "content": f"{PROMPT}\n\n{source}"},
+            ],
+            "temperature": 0, "max_tokens": 128, "seed": 42,
+        })
+        choice = reply["choices"][0]
+        results.append({"girdi": source, "beklenen_ton": tone,
+                        "ceviri": choice["message"]["content"], "bitis": choice["finish_reason"],
+                        "sure_sn": round(time.monotonic() - start, 2)})
+        print(results[-1], flush=True)
+    output = {"model": "emreseyhan/es-Bilge-gemma3-27b-translate-GGUF",
+              "sha256": "037df9df1cdbd9f3fdd250e4da691a525b276e0e6f5b9181eaf476c8cd74ddf5",
+              "nicemleme": "Q4_K_M", "llama_cpp": "b13171", "sonuclar": results}
+    (ROOT / "ceviri_sonuclari.json").write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    run()
