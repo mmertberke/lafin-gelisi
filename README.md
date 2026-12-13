@@ -2,7 +2,7 @@
 
 “Sağ ol ya.” anahtarını bulan birine söylendiğinde teşekkür, sürpriz partiyi ağzından kaçıran birine söylendiğinde sitem taşıyabilir. TÜBİTAK BİLGE’nin Türkçe–İngilizce çeviri modeli bu farkı İngilizceye nasıl aktarıyor?
 
-[Altı diyalogla çeviri tahmini oyna](https://mmertberke.github.io/lafin-gelisi/)
+**Türkçe bağlam benchmarkı · Pilot v0.1.** Üç ifade, altı diyalog ve dokuz kayıtlı çeviri. [GitHub deposu](https://github.com/mmertberke/lafin-gelisi)
 
 ## Yan yana sonuçlar
 
@@ -25,6 +25,21 @@ Diyaloğun ilk satırında da bir anlam kayması var. Model, “çekilişte ikim
 Ubuntu üzerinde, yaklaşık 30 GiB sistem belleğiyle, CPU üzerinde sekiz iş parçacığı kullanıldı. Çalıştırıcı llama.cpp b13171, model biçimi Q4_K_M, bağlam sınırı 512 token, yanıt sınırı 128 token, sıcaklık 0 ve tohum 42 idi. Bu dokuz istekte süreler 10,90–41,69 saniyeydi. Süreler model yüklendikten sonra ölçüldü.
 
 Bu küçük pilotta üç ifadeden birinin İngilizce sözcük seçimi bağlamla değişti. İnsan değerlendiricilerden ton puanı toplanmadı. Bu nedenle sonuçlardan genel bir ton doğruluğu oranı çıkarılamaz.
+
+## Benchmarkı çalıştır
+
+Depo kökünde `python3 benchmark.py` komutu, kayıtlı pilotu model indirmeden değerlendirir. Her diyalogda son konuşma satırını alır, konuşma çizgisini ve kenar boşluklarını çıkarır, ardından bağlamsız çeviriyle karşılaştırır. Büyük harf ve noktalama farkları değişim sayılır.
+
+| Ölçüm | BİLGE 27B Q4_K_M |
+|---|---:|
+| Tamamlanan istek | 9/9 |
+| Hedef yanıtı değişen diyalog | 2/6 |
+| En az bir bağlamda yanıtı değişen ifade | 1/3 |
+| İstek başına medyan süre (CPU) | 33,38 sn |
+
+İki değişim de “Sağ ol ya.” örneklerinde görüldü. Ölçüm sözcük seçimine ve noktalama işaretlerine duyarlıdır. Tonun uygunluğunu incelemek için iki konuşma satırını birlikte okumak gerekir. Aynı İngilizce söz iki bağlamda da uygun olabilir.
+
+Yeni bir koşuyu yayımlanmış pilotla karşılaştırmak için aynı dokuz girdiyi ve yönergeyi kullan. Aşağıdaki yerel çalıştırma adımlarından sonra `python3 ceviri_deneyi.py --cikti yeni_kosu.json` ve ardından `python3 benchmark.py ceviri_sonuclari.json yeni_kosu.json` çalıştır. Ayrıştırıcı her bağlamlı çeviride konuşma çizgisiyle başlayan iki satır bekler. Eksik girdiler ve desteklenmeyen çıktı biçimleri hata verir.
 
 ## Yerelde tekrarlama
 

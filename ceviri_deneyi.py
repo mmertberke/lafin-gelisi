@@ -1,4 +1,5 @@
 """Yerel llama-server üzerinde üç ifade için dokuz bağımsız çeviri üret."""
+import argparse
 import json
 import time
 from pathlib import Path
@@ -16,7 +17,7 @@ def request(path, payload=None):
         return json.load(response)
 
 
-def run():
+def run(output_path):
     props = request("/props")
     if Path(props["model_path"]).resolve() != ROOT / ".local-model/bilge-Q4_K_M.gguf":
         raise RuntimeError("Beklenen model yüklenmedi.")
@@ -44,8 +45,10 @@ def run():
     output = {"model": "emreseyhan/es-Bilge-gemma3-27b-translate-GGUF",
               "sha256": "037df9df1cdbd9f3fdd250e4da691a525b276e0e6f5b9181eaf476c8cd74ddf5",
               "nicemleme": "Q4_K_M", "llama_cpp": "b13171", "sonuclar": results}
-    (ROOT / "ceviri_sonuclari.json").write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n")
+    output_path.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n")
 
 
 if __name__ == "__main__":
-    run()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--cikti", type=Path, default=ROOT / "ceviri_sonuclari.json")
+    run(parser.parse_args().cikti)
