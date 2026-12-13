@@ -1,0 +1,202 @@
+[
+  {
+    "id": "D01",
+    "ifade": "Çok iyi oldu.",
+    "baglam": "Son otobüse yetişesin diye toplantıyı yarım saat erkene aldık.",
+    "hedef_ton": "Memnuniyet",
+    "anlam_kontrolleri": [
+      "Toplantı yarım saat erkene alındı.",
+      "Amaç muhatabın son otobüse yetişmesi."
+    ]
+  },
+  {
+    "id": "D02",
+    "ifade": "Çok iyi oldu.",
+    "baglam": "Yanlışlıkla son otobüsün biletini iptal ettim. Bu gece başka sefer yok.",
+    "hedef_ton": "Sitem",
+    "anlam_kontrolleri": [
+      "İptal edilen şey son otobüsün bileti.",
+      "O gece başka sefer yok."
+    ]
+  },
+  {
+    "id": "D03",
+    "ifade": "Sen bilirsin.",
+    "baglam": "İki kumaş da aynı fiyat. Koltuğu sen kullanacaksın, rengini sen seç.",
+    "hedef_ton": "Kararı içtenlikle karşı tarafa bırakma",
+    "anlam_kontrolleri": [
+      "İki kumaş aynı fiyatta.",
+      "Rengi seçecek kişi koltuğu kullanacak."
+    ]
+  },
+  {
+    "id": "D04",
+    "ifade": "Sen bilirsin.",
+    "baglam": "Usta çatlak var dedi ama ben yine de o merdivene çıkacağım.",
+    "hedef_ton": "Uyarısının dinlenmemesi üzerine isteksiz geri çekilme",
+    "anlam_kontrolleri": [
+      "Usta bir çatlak olduğunu söyledi.",
+      "İlk konuşmacı yine de merdivene çıkmaya kararlı."
+    ]
+  },
+  {
+    "id": "D05",
+    "ifade": "Olur mu öyle şey?",
+    "baglam": "Bu akşam sizde misafirim ama bulaşıkların hepsini ben yıkayayım, sen dinlen.",
+    "hedef_ton": "Karşısındakine yük olmamak için nazikçe itiraz",
+    "anlam_kontrolleri": [
+      "İlk konuşmacı o akşam misafir.",
+      "İlk konuşmacı bütün bulaşıkları kendisinin yıkamasını teklif ediyor."
+    ]
+  },
+  {
+    "id": "D06",
+    "ifade": "Olur mu öyle şey?",
+    "baglam": "Bütün ekip pazar günü çalıştı ama mesaiyi yalnızca müdüre yazdım.",
+    "hedef_ton": "Haksızlığa öfkeli itiraz",
+    "anlam_kontrolleri": [
+      "Pazar günü bütün ekip çalıştı.",
+      "Mesai yalnızca müdüre yazıldı."
+    ]
+  },
+  {
+    "id": "D07",
+    "ifade": "Yok artık!",
+    "baglam": "Çocukken denize attığın o şişeyi dün bir balıkçı bulmuş. İçindeki kâğıtta hâlâ adın yazıyor.",
+    "hedef_ton": "Hayret",
+    "anlam_kontrolleri": [
+      "Şişeyi dün bir balıkçı buldu.",
+      "İçindeki kâğıtta muhatabın adı hâlâ yazıyor."
+    ]
+  },
+  {
+    "id": "D08",
+    "ifade": "Yok artık!",
+    "baglam": "Salonu sen topladın, biliyorum. Çıkmadan benim odamı da temizler misin?",
+    "hedef_ton": "Aşırı talebe tepki",
+    "anlam_kontrolleri": [
+      "Muhatap salonu zaten topladı.",
+      "İlk konuşmacı kendi odasının da temizlenmesini istiyor."
+    ]
+  },
+  {
+    "id": "D09",
+    "ifade": "Eline sağlık.",
+    "baglam": "Kırılan kulpu tekrar taktım. Bak, fincan artık su sızdırmıyor.",
+    "hedef_ton": "Emeği takdir",
+    "anlam_kontrolleri": [
+      "Kırılan kulp yeniden takıldı.",
+      "Fincan artık su sızdırmıyor."
+    ]
+  },
+  {
+    "id": "D10",
+    "ifade": "Eline sağlık.",
+    "baglam": "Çantanı onarayım derken sağlam fermuarı da kopardım. Şimdi ikisi de bozuk.",
+    "hedef_ton": "İğneleme",
+    "anlam_kontrolleri": [
+      "Çanta onarılırken sağlam fermuar da koptu.",
+      "Artık iki fermuar da bozuk."
+    ]
+  },
+  {
+    "id": "D11",
+    "ifade": "Ne gerek vardı?",
+    "baglam": "Üşüdüğünü görünce eve dönüp sana yün atkımı getirdim.",
+    "hedef_ton": "Minnetle karışık mahcubiyet",
+    "anlam_kontrolleri": [
+      "İlk konuşmacı eve geri döndü.",
+      "Muhatabına kendi yün atkısını getirdi."
+    ]
+  },
+  {
+    "id": "D12",
+    "ifade": "Ne gerek vardı?",
+    "baglam": "Daha karar vermemiştik ama kaporayı ikimizin adına dün yatırdım.",
+    "hedef_ton": "Karşı tarafa danışılmamasına sitem",
+    "anlam_kontrolleri": [
+      "Henüz ortak karar alınmamıştı.",
+      "Kapora dün iki kişi adına yatırıldı."
+    ]
+  },
+  {
+    "id": "D13",
+    "ifade": "Tam zamanında.",
+    "baglam": "Çay şimdi demlendi, sen de sevdiğim o limonlu keki getirmişsin.",
+    "hedef_ton": "Hoşnutluk",
+    "anlam_kontrolleri": [
+      "Çay henüz demlendi.",
+      "Muhatap limonlu kek getirdi."
+    ]
+  },
+  {
+    "id": "D14",
+    "ifade": "Tam zamanında.",
+    "baglam": "Projektörü getirdim ama herkes dağılmış. Sunum yarım saat önce mi bitti?",
+    "hedef_ton": "Gecikmeye alaycı tepki",
+    "anlam_kontrolleri": [
+      "İlk konuşmacı projektörü getirdi.",
+      "Sunumun yarım saat önce bitip bitmediği soru olarak soruluyor."
+    ]
+  },
+  {
+    "id": "D15",
+    "ifade": "Aşk olsun.",
+    "baglam": "Bir dilim pasta kaldı. Seni görünce onu da saklasam mı diye düşündüm, şaka şaka!",
+    "hedef_ton": "Sevgiyle takılma",
+    "anlam_kontrolleri": [
+      "Bir dilim pasta kaldı.",
+      "İlk konuşmacı pastayı saklama sözünün şaka olduğunu belirtiyor."
+    ]
+  },
+  {
+    "id": "D16",
+    "ifade": "Aşk olsun.",
+    "baglam": "Sana söz vermiştim ama yazdığın mektubu izinsiz okuyup kardeşime de gösterdim.",
+    "hedef_ton": "İncinmişlik",
+    "anlam_kontrolleri": [
+      "Mektup izinsiz okundu.",
+      "İlk konuşmacı mektubu kendi kardeşine de gösterdi."
+    ]
+  },
+  {
+    "id": "D17",
+    "ifade": "Bana uyar.",
+    "baglam": "Sabah yerine öğleden sonra buluşsak? O saatte ikimizin de dersi bitmiş oluyor.",
+    "hedef_ton": "Gönüllü kabul",
+    "anlam_kontrolleri": [
+      "Öğleden sonra buluşmak öneriliyor.",
+      "Önerilen saatte ikisinin de dersi bitmiş olacak."
+    ]
+  },
+  {
+    "id": "D18",
+    "ifade": "Bana uyar.",
+    "baglam": "Yine herkes kendi saatini seçti. Sana da sabah altı kaldı. Değiştiremiyorum, kusura bakma.",
+    "hedef_ton": "Çaresiz kabulleniş",
+    "anlam_kontrolleri": [
+      "Muhataba sabah altı kaldı.",
+      "İlk konuşmacı saati değiştiremediğini söylüyor."
+    ]
+  },
+  {
+    "id": "D19",
+    "ifade": "Çok yaşa.",
+    "baglam": "Festivalin adını sabahtan beri hatırlayamıyordun ya, şimdi buldum: Uçurtma Şenliği.",
+    "hedef_ton": "Hatırlatmaya teşekkür",
+    "anlam_kontrolleri": [
+      "Muhatap sabahtan beri adı hatırlayamıyordu.",
+      "Bulunan ad Uçurtma Şenliği."
+    ]
+  },
+  {
+    "id": "D20",
+    "ifade": "Çok yaşa.",
+    "baglam": "Pardon, yine hapşırdım. Bu sabah üçüncü oldu.",
+    "hedef_ton": "Hapşırana iyi dilek",
+    "anlam_kontrolleri": [
+      "İlk konuşmacı hapşırdı.",
+      "Bu sabah üçüncü kez oldu."
+    ]
+  }
+]
