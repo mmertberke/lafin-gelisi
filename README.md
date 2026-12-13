@@ -2,6 +2,8 @@
 
 “Sağ ol ya.” anahtarını bulan birine söylendiğinde teşekkür, sürpriz partiyi ağzından kaçıran birine söylendiğinde sitem taşıyabilir. TÜBİTAK BİLGE’nin Türkçe–İngilizce çeviri modeli bu farkı İngilizceye nasıl aktarıyor?
 
+[Altı diyalogla çeviri tahmini oyna](https://mmertberke.github.io/lafin-gelisi/)
+
 ## Yan yana sonuçlar
 
 Her hücrede modelin hedef ifade için ürettiği İngilizce yanıt aynen yer alıyor. Bağlam açıklamaları Türkçe diyaloğun kısa özeti.
