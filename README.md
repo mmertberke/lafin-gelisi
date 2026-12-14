@@ -2,7 +2,9 @@
 
 “Sağ ol ya.” anahtarını bulan birine söylendiğinde teşekkür, sürpriz partiyi ağzından kaçıran birine söylendiğinde sitem taşıyabilir. TÜBİTAK BİLGE’nin Türkçe–İngilizce çeviri modeli bu farkı İngilizceye nasıl aktarıyor?
 
-**Türkçe bağlam benchmarkı · Pilot v0.1.** Üç ifade, altı diyalog ve dokuz kayıtlı çeviri. [GitHub deposu](https://github.com/mmertberke/lafin-gelisi)
+**v0.2 sonuçları:** [20 diyaloğun yan yana çevirileri, ton gözlemleri ve 40 bilgi kontrolü](benchmark_v02/SONUCLAR.md) · [30 ham model çıktısı](benchmark_v02/ceviriler.json)
+
+**İlk pilot · v0.1.** Üç ifade, altı diyalog ve dokuz kayıtlı çeviri. [GitHub deposu](https://github.com/mmertberke/lafin-gelisi)
 
 ## Yan yana sonuçlar
 

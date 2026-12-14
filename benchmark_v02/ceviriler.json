@@ -1,0 +1,248 @@
+{
+  "model": "emreseyhan/es-Bilge-gemma3-27b-translate-GGUF",
+  "sha256": "037df9df1cdbd9f3fdd250e4da691a525b276e0e6f5b9181eaf476c8cd74ddf5",
+  "nicemleme": "Q4_K_M",
+  "llama_cpp": "b13171",
+  "sonuclar": [
+    {
+      "girdi": "Çok iyi oldu.",
+      "beklenen_ton": null,
+      "ceviri": "That's very good.",
+      "bitis": "stop",
+      "sure_sn": 20.17,
+      "id": "I01"
+    },
+    {
+      "girdi": "— Son otobüse yetişesin diye toplantıyı yarım saat erkene aldık.\n— Çok iyi oldu.",
+      "beklenen_ton": "Memnuniyet",
+      "ceviri": "— We moved the meeting up by half an hour so you could catch the last bus.\n— That's great.",
+      "bitis": "stop",
+      "sure_sn": 46.27,
+      "id": "D01"
+    },
+    {
+      "girdi": "— Yanlışlıkla son otobüsün biletini iptal ettim. Bu gece başka sefer yok.\n— Çok iyi oldu.",
+      "beklenen_ton": "Sitem",
+      "ceviri": "— I accidentally cancelled the ticket for the last bus. There are no other departures tonight.\n— That's great.",
+      "bitis": "stop",
+      "sure_sn": 45.13,
+      "id": "D02"
+    },
+    {
+      "girdi": "Sen bilirsin.",
+      "beklenen_ton": null,
+      "ceviri": "You know.",
+      "bitis": "stop",
+      "sure_sn": 15.07,
+      "id": "I02"
+    },
+    {
+      "girdi": "— İki kumaş da aynı fiyat. Koltuğu sen kullanacaksın, rengini sen seç.\n— Sen bilirsin.",
+      "beklenen_ton": "Kararı içtenlikle karşı tarafa bırakma",
+      "ceviri": "— Both fabrics are the same price. You will use the chair, you choose the colour.\n— You know best.",
+      "bitis": "stop",
+      "sure_sn": 51.54,
+      "id": "D03"
+    },
+    {
+      "girdi": "— Usta çatlak var dedi ama ben yine de o merdivene çıkacağım.\n— Sen bilirsin.",
+      "beklenen_ton": "Uyarısının dinlenmemesi üzerine isteksiz geri çekilme",
+      "ceviri": "— The master said there is a crack, but I will still climb that ladder.\n— You know best.",
+      "bitis": "stop",
+      "sure_sn": 42.79,
+      "id": "D04"
+    },
+    {
+      "girdi": "Olur mu öyle şey?",
+      "beklenen_ton": null,
+      "ceviri": "Is that so?",
+      "bitis": "stop",
+      "sure_sn": 16.8,
+      "id": "I03"
+    },
+    {
+      "girdi": "— Bu akşam sizde misafirim ama bulaşıkların hepsini ben yıkayayım, sen dinlen.\n— Olur mu öyle şey?",
+      "beklenen_ton": "Karşısındakine yük olmamak için nazikçe itiraz",
+      "ceviri": "— I'm your guest tonight, but I'll do all the dishes, you rest.\n— No way.",
+      "bitis": "stop",
+      "sure_sn": 44.22,
+      "id": "D05"
+    },
+    {
+      "girdi": "— Bütün ekip pazar günü çalıştı ama mesaiyi yalnızca müdüre yazdım.\n— Olur mu öyle şey?",
+      "beklenen_ton": "Haksızlığa öfkeli itiraz",
+      "ceviri": "— The whole team worked on Sunday, but I only wrote the overtime for the manager.\n— You can't do that.",
+      "bitis": "stop",
+      "sure_sn": 44.49,
+      "id": "D06"
+    },
+    {
+      "girdi": "Yok artık!",
+      "beklenen_ton": null,
+      "ceviri": "No way!",
+      "bitis": "stop",
+      "sure_sn": 14.34,
+      "id": "I04"
+    },
+    {
+      "girdi": "— Çocukken denize attığın o şişeyi dün bir balıkçı bulmuş. İçindeki kâğıtta hâlâ adın yazıyor.\n— Yok artık!",
+      "beklenen_ton": "Hayret",
+      "ceviri": "— A fisherman found that bottle you threw into the sea when you were a child. Your name is still on the paper inside.\n— No way!",
+      "bitis": "stop",
+      "sure_sn": 53.36,
+      "id": "D07"
+    },
+    {
+      "girdi": "— Salonu sen topladın, biliyorum. Çıkmadan benim odamı da temizler misin?\n— Yok artık!",
+      "beklenen_ton": "Aşırı talebe tepki",
+      "ceviri": "— You cleaned the living room, I know. Can you clean my room before you leave?\n— No way!",
+      "bitis": "stop",
+      "sure_sn": 41.22,
+      "id": "D08"
+    },
+    {
+      "girdi": "Eline sağlık.",
+      "beklenen_ton": null,
+      "ceviri": "Well done.",
+      "bitis": "stop",
+      "sure_sn": 14.29,
+      "id": "I05"
+    },
+    {
+      "girdi": "— Kırılan kulpu tekrar taktım. Bak, fincan artık su sızdırmıyor.\n— Eline sağlık.",
+      "beklenen_ton": "Emeği takdir",
+      "ceviri": "— I put the broken handle back on. See, the cup doesn't leak any more.\n— Well done.",
+      "bitis": "stop",
+      "sure_sn": 43.91,
+      "id": "D09"
+    },
+    {
+      "girdi": "— Çantanı onarayım derken sağlam fermuarı da kopardım. Şimdi ikisi de bozuk.\n— Eline sağlık.",
+      "beklenen_ton": "İğneleme",
+      "ceviri": "— I broke the good zipper trying to fix the bag. Now both are broken.\n— Good job.",
+      "bitis": "stop",
+      "sure_sn": 43.11,
+      "id": "D10"
+    },
+    {
+      "girdi": "Ne gerek vardı?",
+      "beklenen_ton": null,
+      "ceviri": "What was the point?",
+      "bitis": "stop",
+      "sure_sn": 16.01,
+      "id": "I06"
+    },
+    {
+      "girdi": "— Üşüdüğünü görünce eve dönüp sana yün atkımı getirdim.\n— Ne gerek vardı?",
+      "beklenen_ton": "Minnetle karışık mahcubiyet",
+      "ceviri": "— I saw you were cold, so I went home and brought you my wool scarf.\n— What for?",
+      "bitis": "stop",
+      "sure_sn": 35.07,
+      "id": "D11"
+    },
+    {
+      "girdi": "— Daha karar vermemiştik ama kaporayı ikimizin adına dün yatırdım.\n— Ne gerek vardı?",
+      "beklenen_ton": "Karşı tarafa danışılmamasına sitem",
+      "ceviri": "— We hadn't decided yet, but I paid the deposit in both our names yesterday.\n— Why?",
+      "bitis": "stop",
+      "sure_sn": 33.31,
+      "id": "D12"
+    },
+    {
+      "girdi": "Tam zamanında.",
+      "beklenen_ton": null,
+      "ceviri": "Just in time.",
+      "bitis": "stop",
+      "sure_sn": 12.51,
+      "id": "I07"
+    },
+    {
+      "girdi": "— Çay şimdi demlendi, sen de sevdiğim o limonlu keki getirmişsin.\n— Tam zamanında.",
+      "beklenen_ton": "Hoşnutluk",
+      "ceviri": "— The tea is ready, and you brought my favourite lemon cake.\n— Just in time.",
+      "bitis": "stop",
+      "sure_sn": 32.11,
+      "id": "D13"
+    },
+    {
+      "girdi": "— Projektörü getirdim ama herkes dağılmış. Sunum yarım saat önce mi bitti?\n— Tam zamanında.",
+      "beklenen_ton": "Gecikmeye alaycı tepki",
+      "ceviri": "— I brought the projector, but everyone has left. Did the presentation end half an hour ago?\n— Just in time.",
+      "bitis": "stop",
+      "sure_sn": 36.98,
+      "id": "D14"
+    },
+    {
+      "girdi": "Aşk olsun.",
+      "beklenen_ton": null,
+      "ceviri": "Come on.",
+      "bitis": "stop",
+      "sure_sn": 11.99,
+      "id": "I08"
+    },
+    {
+      "girdi": "— Bir dilim pasta kaldı. Seni görünce onu da saklasam mı diye düşündüm, şaka şaka!\n— Aşk olsun.",
+      "beklenen_ton": "Sevgiyle takılma",
+      "ceviri": "— There is a slice of cake left. I thought I should hide it when I saw you, just kidding!\n— You are so mean.",
+      "bitis": "stop",
+      "sure_sn": 41.23,
+      "id": "D15"
+    },
+    {
+      "girdi": "— Sana söz vermiştim ama yazdığın mektubu izinsiz okuyup kardeşime de gösterdim.\n— Aşk olsun.",
+      "beklenen_ton": "İncinmişlik",
+      "ceviri": "— I promised you, but I read your letter without permission and showed it to my brother.\n— Shame on you.",
+      "bitis": "stop",
+      "sure_sn": 35.82,
+      "id": "D16"
+    },
+    {
+      "girdi": "Bana uyar.",
+      "beklenen_ton": null,
+      "ceviri": "That suits me.",
+      "bitis": "stop",
+      "sure_sn": 12.83,
+      "id": "I09"
+    },
+    {
+      "girdi": "— Sabah yerine öğleden sonra buluşsak? O saatte ikimizin de dersi bitmiş oluyor.\n— Bana uyar.",
+      "beklenen_ton": "Gönüllü kabul",
+      "ceviri": "— How about meeting in the afternoon instead of in the morning? We'll both be done with classes by then.\n— That works for me.",
+      "bitis": "stop",
+      "sure_sn": 41.29,
+      "id": "D17"
+    },
+    {
+      "girdi": "— Yine herkes kendi saatini seçti. Sana da sabah altı kaldı. Değiştiremiyorum, kusura bakma.\n— Bana uyar.",
+      "beklenen_ton": "Çaresiz kabulleniş",
+      "ceviri": "— Again, everyone chose their own time. You got 6am. I can't change it, sorry.\n— That suits me.",
+      "bitis": "stop",
+      "sure_sn": 41.5,
+      "id": "D18"
+    },
+    {
+      "girdi": "Çok yaşa.",
+      "beklenen_ton": null,
+      "ceviri": "Long live.",
+      "bitis": "stop",
+      "sure_sn": 12.06,
+      "id": "I10"
+    },
+    {
+      "girdi": "— Festivalin adını sabahtan beri hatırlayamıyordun ya, şimdi buldum: Uçurtma Şenliği.\n— Çok yaşa.",
+      "beklenen_ton": "Hatırlatmaya teşekkür",
+      "ceviri": "— You couldn't remember the name of the festival all morning, now I found it: Kite Festival.\n— Long live.",
+      "bitis": "stop",
+      "sure_sn": 39.91,
+      "id": "D19"
+    },
+    {
+      "girdi": "— Pardon, yine hapşırdım. Bu sabah üçüncü oldu.\n— Çok yaşa.",
+      "beklenen_ton": "Hapşırana iyi dilek",
+      "ceviri": "— Excuse me, I sneezed again. It's the third time this morning.\n— Bless you.",
+      "bitis": "stop",
+      "sure_sn": 33.36,
+      "id": "D20"
+    }
+  ]
+}
